@@ -1,0 +1,27 @@
+# Python / venv
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+
+# Data & models
+data/raw/cifar-10-batches-py/
+data/raw/cifar-10-python.tar.gz
+*.pkl
+*.pth
+*.csv
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+
